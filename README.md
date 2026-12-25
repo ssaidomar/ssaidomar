@@ -5,11 +5,11 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20syst%C3%A8mes%2C%20r%C3%A9seaux%20%26%20IA&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — systèmes, réseaux & IA" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20syst%C3%A8mes%2C%20r%C3%A9seaux%20et%20IA&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — systèmes, réseaux et IA" />
 </p>
 
 <p align="center">
-  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Syst%C3%A8mes%2C%20r%C3%A9seaux%20%26%20IA;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%20Bots%2C%20cloud%20et%20outils%20cr%C3%A9%C3%A9s%20avec%20l%27IA" alt="Systèmes, réseaux & IA" /></a>
+  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Syst%C3%A8mes%2C%20r%C3%A9seaux%20et%20IA;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%20Bots%2C%20cloud%20et%20outils%20cr%C3%A9%C3%A9s%20avec%20l%27IA" alt="Systèmes, réseaux et IA" /></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 ```yaml
 nom          : Saïd Omar
-domaine      : Systèmes, réseaux & IA
+domaine      : Systèmes, réseaux et IA
 école        : SUPINFO Paris — Bachelor Informatique, 3e année (2024–2027)
 rythme       : alternance, 1 semaine entreprise / 1 semaine école
 base         : Paris
@@ -159,7 +159,7 @@ hors_écran   :
 
 ```console
 saïd@supinfo:~$ ping -c 1 said-omar.fr
-PING said-omar.fr (Paris) : systèmes, réseaux & IA
+PING said-omar.fr (Paris) : systèmes, réseaux et IA
 64 octets de saïd : une question, un projet ? écrivez-moi
 --- 1 paquet transmis, en attente de votre réponse ---
 ```
