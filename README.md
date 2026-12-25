@@ -138,9 +138,9 @@ hors_écran   :
 
 | | Projet | Ce que c'est | Stack |
 |:-:|---|---|---|
-| 🛡️ | **Ex** | Antivirus Windows : temps réel, ~7 000 règles YARA, quarantaine chiffrée AES-256, anti-ransomware, 100 tests. | Python · PySide6 · YARA · SQLite |
+| 🛡️ | **7Ex** | Antivirus Windows : temps réel, ~7 000 règles YARA, quarantaine chiffrée AES-256, anti-ransomware, 100 tests. | Python · PySide6 · YARA · SQLite |
 | 🖥️ | **7Veil** | Bureau façon macOS pour Windows 11 : dock, widgets, île dynamique, recherche, restauration automatique de Windows. | C# · .NET 10 · WPF |
-| 🏋️ | **Razzia** | App web sport et nutrition installable sur mobile : séances hors ligne, repas, scanner de codes-barres. | Next.js · TypeScript · PostgreSQL · Vercel |
+| 🏋️ | **7Razzia** | App web sport et nutrition installable sur mobile : séances hors ligne, repas, scanner de codes-barres. | Next.js · TypeScript · PostgreSQL · Vercel |
 | 🤖 | **Bots Discord** | Anti-raid et multi-commandes, hébergés sur Fly.io et Railway, supervisés avec UptimeRobot. | Fly.io · Railway · PostgreSQL |
 
 <!--
