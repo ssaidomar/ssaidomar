@@ -134,14 +134,14 @@ hors_écran   :
 | 🎮 | **[RAWG Explorer](https://www.said-omar.fr/projets/rawg-explorer/)** | Application web en équipe connectée à l'API RAWG.io, tests end-to-end (SUPINFO, 2026). | React 19 · TypeScript · Cypress |
 | 📈 | **[Analyse NOAA](https://www.said-omar.fr/projets/analyse-noaa/)** | Traitement et visualisation de séries temporelles de gaz à effet de serre (SUPINFO, 2026). | Python · Jupyter |
 
-#### `// projets perso — créés avec l'IA`
+#### `// projets perso — (code privé · démo sur demande)`
 
-| | Projet | Ce que c'est |
-|:-:|---|---|
-| 🤖 | **Bots Discord (dont CAT Bot)** | Anti-raid et multi-commandes. Hébergés sur Fly.io et Railway, base PostgreSQL (Neon), supervision 24h/24 avec UptimeRobot. |
-| 🛡️ | **Antivirus perso** | Outil de détection développé pour mon propre usage. |
-| 🖥️ | **Interface façon macOS pour Windows** | Personnalisation complète de l'interface Windows. |
-| 🎯 | **Application de crosshair** | Viseur affiché par-dessus l'écran. |
+| | Projet | Ce que c'est | Stack |
+|:-:|---|---|---|
+| 🛡️ | **Ex** | Antivirus Windows : temps réel, ~7 000 règles YARA, quarantaine chiffrée AES-256, anti-ransomware, 100 tests. | Python · PySide6 · YARA · SQLite |
+| 🖥️ | **7Veil** | Bureau façon macOS pour Windows 11 : dock, widgets, île dynamique, recherche, restauration automatique de Windows. | C# · .NET 10 · WPF |
+| 🏋️ | **Razzia** | App web sport et nutrition installable sur mobile : séances hors ligne, repas, scanner de codes-barres. | Next.js · TypeScript · PostgreSQL · Vercel |
+| 🤖 | **Bots Discord | Anti-raid et multi-commandes, hébergés sur Fly.io et Railway, supervisés avec UptimeRobot. | Fly.io · Railway · PostgreSQL |
 
 <!--
   // stats — à activer quand tes dépôts seront publics (sinon les cartes sont vides).
