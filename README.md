@@ -5,17 +5,17 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20alternance%20%E2%80%94%20support%20informatique%20et%20r%C3%A9seaux&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — alternance support informatique et réseaux" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20syst%C3%A8mes%2C%20r%C3%A9seaux%20%26%20IA&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — systèmes, réseaux & IA" />
 </p>
 
 <p align="center">
-  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Technicien%20support%20informatique%20et%20r%C3%A9seaux;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%20Disponible%20imm%C3%A9diatement%20%C2%B7%20Paris" alt="Technicien support informatique et réseaux" /></a>
+  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Syst%C3%A8mes%2C%20r%C3%A9seaux%20%26%20IA;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%20Bots%2C%20cloud%20et%20outils%20cr%C3%A9%C3%A9s%20avec%20l%27IA" alt="Systèmes, réseaux & IA" /></a>
 </p>
 
 <p align="center">
   <a href="https://www.said-omar.fr"><img src="https://img.shields.io/badge/%3E%20portfolio-said--omar.fr-00ffc8?style=for-the-badge&labelColor=070b14&color=00ffc8" alt="portfolio" /></a>
   <a href="https://www.linkedin.com/in/saidallaoui-saidomar"><img src="https://img.shields.io/badge/%3E%20linkedin-saidallaoui--saidomar-00ffc8?style=for-the-badge&labelColor=070b14&color=00ffc8" alt="linkedin" /></a>
-  <a href="https://www.said-omar.fr/Assets/CV_Said_OMAR_S.pdf"><img src="https://img.shields.io/badge/%3E%20cv-pdf-00ffc8?style=for-the-badge&labelColor=070b14&color=00ffc8" alt="cv" /></a>
+  <a href="https://www.said-omar.fr/cv/"><img src="https://img.shields.io/badge/%3E%20cv-said--omar.fr%2Fcv-00ffc8?style=for-the-badge&labelColor=070b14&color=00ffc8" alt="cv" /></a>
   <a href="mailto:said@said-omar.fr"><img src="https://img.shields.io/badge/%3E%20mail-said%40said--omar.fr-00ffc8?style=for-the-badge&labelColor=070b14&color=00ffc8" alt="mail" /></a>
 </p>
 
@@ -29,12 +29,12 @@
 
 ```yaml
 nom          : Saïd Omar
-poste_visé   : Alternance — Technicien support informatique & réseaux
+domaine      : Systèmes, réseaux & IA
 école        : SUPINFO Paris — Bachelor Informatique, 3e année (2024–2027)
-rythme       : 1 semaine entreprise / 1 semaine école
-dispo        : immédiatement
+rythme       : alternance, 1 semaine entreprise / 1 semaine école
 base         : Paris
 objectif     : évoluer vers l'administration systèmes et réseaux
+passion      : l'IA, que j'utilise au quotidien pour créer mes propres outils
 hors_écran   :
   - secouriste bénévole (PSE2) — FFSS 75
   - technicien de catastrophe — Corps Mondial de Secours
@@ -70,7 +70,7 @@ hors_écran   :
 ### `// compétences`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,bash,docker,aws,git,github&theme=dark&perline=8" alt="Windows, Linux, Bash, Docker, AWS, Git, GitHub" /><br/>
+  <img src="https://skillicons.dev/icons?i=windows,linux,bash,docker,aws,postgres,git,github&theme=dark&perline=8" alt="Windows, Linux, Bash, Docker, AWS, PostgreSQL, Git, GitHub" /><br/>
   <img src="https://skillicons.dev/icons?i=python,react,ts,js,php,nodejs,cs,godot&theme=dark&perline=8" alt="Python, React, TypeScript, JavaScript, PHP, Node.js, C#, Godot" />
 </p>
 
@@ -81,17 +81,21 @@ hors_écran   :
   <img src="https://img.shields.io/badge/Masterisation-0d1320?style=flat-square&labelColor=0d1320" alt="Masterisation" />
   <img src="https://img.shields.io/badge/Cisco-0d1320?style=flat-square&labelColor=0d1320" alt="Cisco" />
   <img src="https://img.shields.io/badge/TCP%2FIP-0d1320?style=flat-square&labelColor=0d1320" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/Fly.io-0d1320?style=flat-square&labelColor=0d1320" alt="Fly.io" />
+  <img src="https://img.shields.io/badge/Railway-0d1320?style=flat-square&labelColor=0d1320" alt="Railway" />
+  <img src="https://img.shields.io/badge/UptimeRobot-0d1320?style=flat-square&labelColor=0d1320" alt="UptimeRobot" />
+  <img src="https://img.shields.io/badge/IA%20g%C3%A9n%C3%A9rative-0d1320?style=flat-square&labelColor=0d1320" alt="IA générative" />
   <img src="https://img.shields.io/badge/Cypress-0d1320?style=flat-square&labelColor=0d1320" alt="Cypress" />
   <img src="https://img.shields.io/badge/Jupyter-0d1320?style=flat-square&labelColor=0d1320" alt="Jupyter" />
 </p>
 
-| Support et poste de travail | Systèmes et réseaux | Développement (bases) |
+| Support et poste de travail | Systèmes, réseaux et cloud | IA et développement |
 |---|---|---|
-| Support utilisateurs N1 | Active Directory | React, TypeScript |
-| Outils de tickets (GLPI) | Réseau : Cisco, TCP/IP | Python |
-| Windows, Microsoft 365 | Linux, Bash | PHP, API REST |
-| Installation et masterisation de postes | Docker | Tests Cypress |
-| Réparation matériel : PC, tablettes, téléphones | Cloud AWS (bases) | Git / GitHub |
+| Support utilisateurs N1 | Active Directory | IA générative au quotidien (Claude) |
+| Outils de tickets (GLPI) | Réseau : Cisco, TCP/IP | Projets assistés par IA |
+| Windows, Microsoft 365 | Linux, Bash, Docker | Python, React, TypeScript |
+| Installation et masterisation de postes | Cloud : AWS (bases), Fly.io, Railway | PHP, API REST, tests Cypress |
+| Réparation matériel : PC, tablettes, téléphones | PostgreSQL (Neon), supervision UptimeRobot | Git / GitHub |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:070b14,50:00ffc8,100:070b14&height=2" width="100%" />
 
@@ -100,6 +104,20 @@ hors_écran   :
 <p align="center">
   <a href="https://www.credly.com/badges/5c7791ad-4299-45df-ae4c-85f7b71a8f7b/public_url"><img src="https://img.shields.io/badge/Cisco%20CCNA-Introduction%20to%20Networks%20%C2%B7%202025-00ffc8?style=for-the-badge&labelColor=070b14" alt="Cisco CCNA : Introduction to Networks" /></a>
   <a href="https://www.credly.com/badges/716ed932-6e30-494f-be0f-ee78d2d35f7c/public_url"><img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations%20%C2%B7%202026-00ffc8?style=for-the-badge&labelColor=070b14" alt="AWS Academy Cloud Foundations" /></a>
+  <a href="https://www.credly.com/badges/ed7516f9-5596-433f-acca-7df882fe7442/public_url"><img src="https://img.shields.io/badge/IBM-Cybersecurity%20Fundamentals%20%C2%B7%202026-00ffc8?style=for-the-badge&labelColor=070b14" alt="IBM SkillsBuild : Cybersecurity Fundamentals" /></a>
+</p>
+
+<p align="center"><sub><code>// IA — IBM SkillsBuild · 2026</code></sub></p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/d2a8ae97-1a33-4a8a-8085-f286af34a083/public_url"><img src="https://img.shields.io/badge/IBM-Responsible%20AI%20and%20Risk%20Management-00ffc8?style=flat-square&labelColor=070b14" alt="Responsible AI and Risk Management" /></a>
+  <a href="https://www.credly.com/badges/34ca5f73-f9b5-4802-8a6e-fb5cce5d02e5/public_url"><img src="https://img.shields.io/badge/IBM-AI%20Efficiencies%20and%20Governance-00ffc8?style=flat-square&labelColor=070b14" alt="AI Efficiencies and Governance" /></a>
+  <a href="https://www.credly.com/badges/005836b0-abaa-4684-960a-5b281913546d/public_url"><img src="https://img.shields.io/badge/IBM-Human--AI%20Collaborative%20Planning-00ffc8?style=flat-square&labelColor=070b14" alt="Human-AI Collaborative Planning" /></a>
+  <a href="https://www.credly.com/badges/c2c986e2-ba96-4750-8974-a575bca31f0a/public_url"><img src="https://img.shields.io/badge/IBM-Enterprise%20AI%20Business%20Solutions-00ffc8?style=flat-square&labelColor=070b14" alt="Enterprise AI Business Solutions" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/61ca5f64-b083-4e5b-bb76-685bc7e2aa37/badges/21772270"><img src="https://img.shields.io/badge/Google%20AI%20Studio-Develop%20AI--Powered%20Prototypes%20%C2%B7%202026-00ffc8?style=flat-square&labelColor=070b14" alt="Google AI Studio : Develop AI-Powered Prototypes" /></a>
 </p>
 
 <p align="center"><sub><code>+ PSE2 · USAR · BAFA</code></sub></p>
@@ -116,6 +134,15 @@ hors_écran   :
 | 🎮 | **[RAWG Explorer](https://www.said-omar.fr/projets/rawg-explorer/)** | Application web en équipe connectée à l'API RAWG.io, tests end-to-end (SUPINFO, 2026). | React 19 · TypeScript · Cypress |
 | 📈 | **[Analyse NOAA](https://www.said-omar.fr/projets/analyse-noaa/)** | Traitement et visualisation de séries temporelles de gaz à effet de serre (SUPINFO, 2026). | Python · Jupyter |
 
+#### `// projets perso — créés avec l'IA`
+
+| | Projet | Ce que c'est |
+|:-:|---|---|
+| 🤖 | **Bots Discord (dont CAT Bot)** | Anti-raid et multi-commandes. Hébergés sur Fly.io et Railway, base PostgreSQL (Neon), supervision 24h/24 avec UptimeRobot. |
+| 🛡️ | **Antivirus perso** | Outil de détection développé pour mon propre usage. |
+| 🖥️ | **Interface façon macOS pour Windows** | Personnalisation complète de l'interface Windows. |
+| 🎯 | **Application de crosshair** | Viseur affiché par-dessus l'écran. |
+
 <!--
   // stats — à activer quand tes dépôts seront publics (sinon les cartes sont vides).
   Supprime cette ligne et la balise de fin de commentaire pour les activer.
@@ -131,9 +158,9 @@ hors_écran   :
 ### `// contact`
 
 ```console
-saïd@supinfo:~$ ping -c 1 alternance
-PING alternance (Paris) : rythme 1 semaine entreprise / 1 semaine école
-64 octets de saïd : disponible immédiatement
+saïd@supinfo:~$ ping -c 1 said-omar.fr
+PING said-omar.fr (Paris) : systèmes, réseaux & IA
+64 octets de saïd : une question, un projet ? écrivez-moi
 --- 1 paquet transmis, en attente de votre réponse ---
 ```
 
