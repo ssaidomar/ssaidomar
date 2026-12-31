@@ -5,11 +5,11 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20syst%C3%A8mes%2C%20r%C3%A9seaux%20et%20IA&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — systèmes, réseaux et IA" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,60:0d1320,100:00ffc8&height=200&section=header&text=Sa%C3%AFd%20Omar&fontSize=64&fontColor=e8edf3&fontAlignY=36&desc=%2F%2F%20alternant%20d%C3%A9veloppeur%20logiciel&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Saïd Omar — alternant développeur logiciel" />
 </p>
 
 <p align="center">
-  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Syst%C3%A8mes%2C%20r%C3%A9seaux%20et%20IA;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%20Bots%2C%20cloud%20et%20outils%20cr%C3%A9%C3%A9s%20avec%20l%27IA" alt="Systèmes, réseaux et IA" /></a>
+  <a href="https://www.said-omar.fr"><img src="https://readme-typing-svg.demolab.com?font=Fira+Mono&weight=500&size=20&duration=2800&pause=900&color=00FFC8&center=true&vCenter=true&width=620&lines=%3E%20Alternant%20d%C3%A9veloppeur%20logiciel;%3E%20Outils%20internes%20chez%20Ambulance%20Ezy;%3E%20SUPINFO%20%C2%B7%20Bachelor%203e%20ann%C3%A9e;%3E%204%20stages%2C%20dont%202%20chez%20SNCF%20R%C3%A9seau" alt="Alternant développeur logiciel chez Ambulance Ezy" /></a>
 </p>
 
 <p align="center">
@@ -29,17 +29,18 @@
 
 ```yaml
 nom          : Saïd Omar
-domaine      : Systèmes, réseaux et IA
+poste        : alternant développeur logiciel — Ambulance Ezy (depuis déc. 2026)
+missions     : création d'outils internes
 école        : SUPINFO Paris — Bachelor Informatique, 3e année (2024–2027)
-rythme       : alternance, 1 semaine entreprise / 1 semaine école
+rythme       : 1 semaine entreprise / 1 semaine école, surtout à distance
 base         : Paris
-objectif     : évoluer vers l'administration systèmes et réseaux
-passion      : l'IA, que j'utilise au quotidien pour créer mes propres outils
+parcours     : support, réseau et réparation (4 stages), puis développement
 hors_écran   :
   - secouriste bénévole (PSE2) — FFSS 75
   - technicien de catastrophe — Corps Mondial de Secours
   - coordinateur scout — Éclaireuses Éclaireurs de France
-  - capitaine d'équipe de handball
+  - handball depuis 8 ans, capitaine d'équipe
+  - randonnée : GR20 terminé en 7 jours
 ```
 
 </td>
@@ -51,6 +52,9 @@ hors_écran   :
 ### `// parcours`
 
 ```diff
+@@ alternance @@
++ 2026  Ambulance Ezy — développeur logiciel     outils internes, depuis décembre 2026
+
 @@ 4 stages en support et réparation @@
 + 2024  Allrepair — technicien réparation       ~5 appareils/jour (téléphones, tablettes, PC)
 + 2023  SNCF Réseau — technicien bureautique    ~10 tickets/jour, du diagnostic à la résolution
@@ -58,7 +62,7 @@ hors_écran   :
 + 2022  SNCF Réseau — technicien bureautique    ~5 tickets/jour, support téléphone et à distance
 
 @@ développement @@
-+ 2025  EEDF — stage développeur                 refonte du site web Jeito
++ 2025  EEDF — stage développeur (à distance)    refonte du site web Jeito
 
 @@ formation @@
 # 2024–2027  SUPINFO — Bachelor Informatique, 3e année
@@ -159,7 +163,7 @@ hors_écran   :
 
 ```console
 saïd@supinfo:~$ ping -c 1 said-omar.fr
-PING said-omar.fr (Paris) : systèmes, réseaux et IA
+PING said-omar.fr (Paris) : développement, systèmes et IA
 64 octets de saïd : une question, un projet ? écrivez-moi
 --- 1 paquet transmis, en attente de votre réponse ---
 ```
